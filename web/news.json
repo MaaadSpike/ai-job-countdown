@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:45Z",
+ "updated": "2026-11-29T21:47Z",
  "fields": {
   "11": {
    "zh": "管理",
@@ -92,6 +92,84 @@
  },
  "items": [
   {
+   "id": "e0058837711d",
+   "k": "signal",
+   "date": "2026-11-29",
+   "src": "The Decoder",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3lGTjdiT19XNF9fNU9FUVZoclpmTmVnaXBpR0U4eTdUUmxSN2hIdmhWb0h0aTYxcTJqa0JfdFlSeEtjd2YyR3hrLURQVTBLOEtmdWpiRnVVMVIyMVlKVlFzaWNGOUFWdzlCdm5tWlBfSkNMWmhKZl9uanJtMGJyRFhaSXJrXzhacldSeE0zS1BKeHFPbm94cUxzcFhnUEYtaEZ6ZWdRQjhfQQ?oc=5",
+   "fields": [
+    "15"
+   ],
+   "en": {
+    "t": "Anthropic rejects claims that Claude sabotages coding work tied to AI development"
+   }
+  },
+  {
+   "id": "b152a37a6b8e",
+   "k": "signal",
+   "date": "2026-11-29",
+   "src": "The San Francisco Standard",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54WDJfdHREY0JUZnhPRGZnTTVqY2NXdHMwcGhjcWRWaEpUTUpET0lPdHFCRUMxM3dKTk1pQXh6U3hVTGlJUDRUTjNMQnZuQ3hzZ0pJZ2U2azlqbl9YWjVqVDdzcGFtZW5FRXVmWjlKclpYV2tQ?oc=5",
+   "fields": [
+    "35"
+   ],
+   "en": {
+    "t": "SF’s AI boom is driving a shortage of elite private chefs"
+   }
+  },
+  {
+   "id": "a1a991e22dcf",
+   "k": "signal",
+   "date": "2026-11-29",
+   "src": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUU5cGE3MUZiN29oWXNmVlVxVzJqOVpMNGxHNzVIZGdfSUdZTHNsTmluMDR0WmJ4bnlyaTcya19nRDJqQjgzcTJlb29VV1JpU3VqNGVELUNQWG9kSHZRVk1SMnR4S2Z2cTBwTEdFYk56d2lOeGNIQ0Vjd0dBRXRnakNVV0IxUWpIZTZRSlNXR2JzdTRMTlNNMmtFdFk?oc=5",
+   "fields": [
+    "15"
+   ],
+   "en": {
+    "t": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions"
+   }
+  },
+  {
+   "id": "a0c47b414102",
+   "k": "signal",
+   "date": "2026-11-29",
+   "src": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0hkU0VCeFFmLUVVZHI0NWNiUm5NSndaZkdsdXR2RTFDTm4wTURjLUVjMW9lOThZZkxackllakE1c1BuakxwdmJKTnRuT1lVV1kwVHBadnhta3B4dUpiUDcxTUtKUFgteWdjNjBBckZBWS13ckh5MDZXSE5JTkJ1NTN0S2dQeFRxRk41RnM3V3dhOVhRb0JxOHVUcDgyWmdZd0VRdWdkOA?oc=5",
+   "fields": [
+    "19"
+   ],
+   "en": {
+    "t": "AI’s drug discovery boom faces new test: Proving its medicines work (XBI:NYSEARCA)"
+   }
+  },
+  {
+   "id": "0aaec1a1bc5f",
+   "k": "signal",
+   "date": "2026-11-29",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXNBY0I5cDJoTFV5dFZjMmw5cUswRUtuOElKS1JOTEQzR3hKcThFZ2Z5VTc3UHhDTm1ta0xidE9fNVFROENUTVJoQmM5WmxFdkUxd0d5SE9IaEZ6cmlRelNyTmtocVkzS3BWYWdLdFpEZ0Y1bDZiMlNvYVlWNFhaUlQ0WHFzRU9WbktZRGw0MU12NU9ua0FqVklraGlCSzUtVzgtemdn?oc=5",
+   "fields": [
+    "19"
+   ],
+   "en": {
+    "t": "Biology Is Outsmarting Investors Betting Billions on AI Drugs"
+   }
+  },
+  {
+   "id": "090ef9ae31b8",
+   "k": "signal",
+   "date": "2026-11-29",
+   "src": "Business Insider",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdFBldmtnb21TTF9OWUgzUnZGZHRuTFdiR1FOQkV5VGlLZ3BzS0lVcTIxT1c2cGFlMV9Na0xxakZ0cXI0QzhXZHhha1JLZVA5Wm1iWnZYSzNOYkJnUkdYcjY0ZjhmVndxWnFRcnZveGNOUG5tS2RBTjRubFRmUjZkNDFUa0J3V0g2M2RCMDVn?oc=5",
+   "fields": [
+    "15"
+   ],
+   "en": {
+    "t": "4 OpenAI engineers and a product leader reveal how to get hired in the new era of AI coding"
+   }
+  },
+  {
    "id": "d55362805379",
    "k": "signal",
    "date": "2026-11-28",
@@ -118,6 +196,19 @@
    }
   },
   {
+   "id": "aad38725ffcf",
+   "k": "signal",
+   "date": "2026-11-28",
+   "src": "Qazinform",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYldEblBhd3kwdWUzWkVDdWNUdE1tVW9xRF9FWkpiNkFCTUY5b21MbUd3bDZGUHIzVi1yUTdEWXlhNzYzRXlJajc3NzFDek1JRFBiMjZCcDExN29rSlhqUDJJT1UwdGhwUVBFSGdaQmtSZUp4ZjlsdnZIQVdkWXFQY21DOFFCLXVNc19yWjQ0Tlhuay12djV3NtIBmAFBVV95cUxPVFBGYUlOQWZtU2xqdHVHMFAyOTlUdFl6dnk5aUdmdkFvd3RBUzhUTFdITkdrYno0UDR6X1lMZWdFdTNjWEdIN21FdElMZHhCNUVna0prQlBpTHlzSFVwcFlDa2VLaVVEcUdKS25ONkhlbjY5RW1DbWptZlVkVkhwbV9hR3lJc0dSaFIydklDbmo0LXNSTVJtZA?oc=5",
+   "fields": [
+    "27"
+   ],
+   "en": {
+    "t": "Researchers unveil Kazakh-language AI model for journalists"
+   }
+  },
+  {
    "id": "a5480e46180e",
    "k": "signal",
    "date": "2026-11-28",
@@ -128,6 +219,19 @@
    ],
    "en": {
     "t": "A Coding Agent Scored Higher by Giving Part of the Job to a Cheaper Model"
+   }
+  },
+  {
+   "id": "95bbdaa9b119",
+   "k": "signal",
+   "date": "2026-11-28",
+   "src": "Tech Xplore",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CdkIyOWtBMlJzVGdRSFNKemVXTWpvc19VTnlLM1N5aFA0ck8wSVVZMFVFT0o1V3NGM2hYTFdYLVhjTXJzSXBnM1ZBYkN6M18ydTZRNlNjTDQ4Z2w1RDVOQVBtRnRmbmlSblNEdExScjF1VktMLTg4WjA3YjQ?oc=5",
+   "fields": [
+    "47"
+   ],
+   "en": {
+    "t": "AI teaches a 5-metric-ton construction loader to perform acrobatics"
    }
   },
   {
@@ -560,19 +664,6 @@
    }
   },
   {
-   "id": "df7ad6c44b6e",
-   "k": "signal",
-   "date": "2026-11-25",
-   "src": "The New Stack",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ORnM2QXFuaDQ5RFo4ZldrWHJOWG9XTnR1a0tIc1FPa3JhN20tUWJNbGtWUWlSakdMTVMzYTFZeXg3QUJyaDJyNUduY1B3MVRhRWNwUm5CaXNhbXJiajVpbnNQNGhVdw?oc=5",
-   "fields": [
-    "15"
-   ],
-   "en": {
-    "t": "Anthropic’s Claude Ship tackles the pull request bottleneck created by AI coding agents"
-   }
-  },
-  {
    "id": "cf98df637598",
    "k": "signal",
    "date": "2026-11-25",
@@ -609,6 +700,32 @@
    ],
    "en": {
     "t": "Why practicing U.S. lawyers are returning to law school in the Age of AI"
+   }
+  },
+  {
+   "id": "af6f4e677b27",
+   "k": "signal",
+   "date": "2026-11-25",
+   "src": "Governing",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUzBHOHEzWU0wQWhkSlN4bTdlOWhtOEJQZnhBNXMwbHlFNFZ5QW92WTNkLVBacnN3YVZqbmkzeTllb2gwSUdLMjlkbWlOdlVsMmlFLW5vQjhlUThCekpkeGxMaEJSMUQ0bC1qZnJLR2ZMY0V0aFZCMFA3RDg2UHF3b1RFQzFKX3Z4ekdFaWExQnM5VHZfcng2WUx0Vl9oTHlYVGVLV3hoVmowZw?oc=5",
+   "fields": [
+    "33"
+   ],
+   "en": {
+    "t": "Connecticut Police Are Using AI With Few Statewide Rules"
+   }
+  },
+  {
+   "id": "a71f10b6ba87",
+   "k": "signal",
+   "date": "2026-11-25",
+   "src": "Columbia Business School",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSUtWVHl2SkYxZ1N5d1lHVGJTX2VZYnJLOTEtMm1UdGxTSW1lczk5bDRLUUZGMHBNM0J3RkRjNVNOTmlKc096cUFCanJvZ1hqRV9NeE00U01IS0d2N09LX2xFb1J5NUlQRG81akpPaUhERmhRWVVFdHlLSEJqZFZhVWdrQjlpY215WG9uTmZ1dw?oc=5",
+   "fields": [
+    "47"
+   ],
+   "en": {
+    "t": "How 4 Columbia founders use AI to disrupt industries from beekeeping to construction"
    }
   },
   {
@@ -781,19 +898,6 @@
    }
   },
   {
-   "id": "ee7a8610efe1",
-   "k": "signal",
-   "date": "2026-11-24",
-   "src": "Phys.org",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UUDhjcmNvR2pmaHJuYm1Ha0d0NFkxVGZVRlVVRm5PcVJCN3drVnA1U1RJTFpjNmN6TnNNSEJXZDVSV2JhR01fU3dTcWxGRjc1Z253WDROVWc2b0NuYVpCZ0lvWVhYVV9hYXdkOQ?oc=5",
-   "fields": [
-    "15"
-   ],
-   "en": {
-    "t": "AI has solved a host of big math problems—here's why this threatens the whole field of mathematics"
-   }
-  },
-  {
    "id": "e3b0e586f343",
    "k": "signal",
    "date": "2026-11-24",
@@ -908,19 +1012,6 @@
    ],
    "en": {
     "t": "Journalism in the age of AI: what kind of future do we want?"
-   }
-  },
-  {
-   "id": "4c28a012b663",
-   "k": "signal",
-   "date": "2026-11-24",
-   "src": "The Economist",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT0pfZ3BqWkJKa09pU1REalcwZEw4MXBqbHJzNGxCaGFjSFJIajJnTUxEa3pjT2JqS0tuaGRuUFhTV2xEUDA4Y0JHSnVwT3huckNSTE5zS1FjMHZydVk3c3NXLWNHVHNzeHozZm9XM2xoWHNxeDlZZFI0ZU5fVDJBeEZaSG1oZzhlQ0F2Z2FYNEVLLWx1SzY5TTZn?oc=5",
-   "fields": [
-    "15"
-   ],
-   "en": {
-    "t": "AI will inspire a golden age of mathematics"
    }
   },
   {
@@ -1418,6 +1509,19 @@
    }
   },
   {
+   "id": "b678706ccdea",
+   "k": "signal",
+   "date": "2026-11-19",
+   "src": "Hogan Lovells Cadwalader",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWNKejlHS2EyVWpfVlVQWk9VQ2NSSzVUdHBERTlOYmlDRkxJMnR2eFQxWmEyalJ1aWtHMzN4a1U3bDI0WDJjN093ZFdPMkxETkhrakhoWGYweGFEZEExOXl5YmpVaHM4aS1qVmk4Vjg1ckstU1d6LUdwQkgwMEp2endGdkNrYU5jNjVqRnZpOV9YNjZUMmZYemNLaWdnajIxdjF3?oc=5",
+   "fields": [
+    "43"
+   ],
+   "en": {
+    "t": "California imposes new human requirements for AI customer service"
+   }
+  },
+  {
    "id": "ad2fd6921e29",
    "k": "signal",
    "date": "2026-11-19",
@@ -1519,6 +1623,19 @@
    ],
    "en": {
     "t": "This Premium Ecovacs Cleaning Robot Is Over $400 Off for Black Friday"
+   }
+  },
+  {
+   "id": "37144e9a47a0",
+   "k": "signal",
+   "date": "2026-11-19",
+   "src": "JURIST.org",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY0l6SHNMSUV0cGR4Nk9ieVNBWWRaXzc1ZGdNanZtN1BNX3h3ZDBtMVJKeFVYRU1xZ2tIck54Mm5Ib3RrVnRiSFB2a3NxUVdvenpKUDJUcDhMcEtHWExwbGVMQVRYamNTN2xyaGxxSVB5RlhkWEF6TGZOQkg0cFQyc3A0UnV3U01MbFBVeUZER1JxQWc0cUxhTXVhS1VJT2dsbzE0eV81NFE2ZjlHeWVfMC01WmpNNktNWG90RnMwN3ExQXhhZTFzZHJaZldKX1N1SXRr?oc=5",
+   "fields": [
+    "23"
+   ],
+   "en": {
+    "t": "The Objection an AI Draft Leaves Out: Why Judges Must Check Rulings Against the Original Record"
    }
   },
   {
@@ -1678,6 +1795,19 @@
    }
   },
   {
+   "id": "4574987f410f",
+   "k": "signal",
+   "date": "2026-11-18",
+   "src": "Transport Topics",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBza0tDV3pYWTB1WFJGbkQ0dDRyb1VfeGZ3dC1MM1RUWlZnbjNHZ0RUM1BFcXFkbE5NdjI1eXBLVmIwY1hCVXN2R3BDQ0IwdUp2R0ZaYUVmamNhNy1LRkhvNHp3dzZ1YXc?oc=5",
+   "fields": [
+    "53"
+   ],
+   "en": {
+    "t": "Pony AI’s sales beat estimates as robotaxi business expands"
+   }
+  },
+  {
    "id": "31ecfb453bea",
    "k": "signal",
    "date": "2026-11-18",
@@ -1701,6 +1831,19 @@
    ],
    "en": {
     "t": "USC Engineers Develop AI-Powered Ring That Detects Stress With Light"
+   }
+  },
+  {
+   "id": "2a536af52dc7",
+   "k": "signal",
+   "date": "2026-11-18",
+   "src": "C-SPAN",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVXFkRDVpZDRCQXZoWV84ZU9HX0NoTDhTYlZzZFB3NGVrVGJnVnJQbDBDVEh6Y0Q1aTY3bHFkQl8tN3BkN0hLdlJqV0lEZlAyb3ZXeV9TV3NnM0U5Nm1mZnFVYVRFNFNmSWxmSXJDTWVLOWN3MXh6Z0JmTGprN1NKQ3JlbEVXUkhKQVNIQ2FBbGJxQzVkZ2FxTkg4YjY2bkRRejV1eFBtN2ZzQl9UNWYyNGxCVXk?oc=5",
+   "fields": [
+    "11"
+   ],
+   "en": {
+    "t": "Executives Discuss Safeguarding Artificial Intelligence"
    }
   },
   {

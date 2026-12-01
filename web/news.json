@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:47Z",
+ "updated": "2026-12-01T04:44Z",
  "fields": {
   "11": {
    "zh": "管理",
@@ -91,6 +91,266 @@
   }
  },
  "items": [
+  {
+   "id": "b754c8474ac6",
+   "k": "signal",
+   "date": "2026-12-01",
+   "src": "SiliconANGLE",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRUl5V291X1FacC1qcG15cEVHNjl6b2NLelFyLU1TaEVyR1lMaU5QeU9CVzlqY0NPbXRhWVhod1ZKUFFPYnNZdnduUzVMZlhDQ3BMYWV0UVJJczZmSDVUb3c1aE9GM0pzMVRWRnBGNGsyUGhhSU0zX1g4Vk9Ob2psMjlkUmdVR3hVN2pjRDRqelN2WHcxQ2g0dGd6N3VObHk0RERuUHMyZkhpWGtUZDRicnAzMUNoYnVBdzZuM1R6SEVqbHV2LTh0WEI4TDlFUDBaY0NkRU94WQ?oc=5",
+   "fields": [
+    "15"
+   ],
+   "en": {
+    "t": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents"
+   }
+  },
+  {
+   "id": "631b72158555",
+   "k": "signal",
+   "date": "2026-12-01",
+   "src": "NJBIZ",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE8zamV1MmJkUGRWcWxIb1M4YmlNQWNDdThXT2hteHhJdV9xZWpyenZ3cWpxeWluRGJibHFGTVp1UE0?oc=5",
+   "fields": [
+    "13"
+   ],
+   "en": {
+    "t": "AI underwriting raises risks for business insurance"
+   }
+  },
+  {
+   "id": "0b9e6706e2f4",
+   "k": "signal",
+   "date": "2026-12-01",
+   "src": "Marketing-Interactive",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMFBXOTk4WjB3STlDWnJZMkRwTWFUNjZKUThHR2pTNDg1aFFtZEZFNGh0dUNTMnBDU0Q3VzdXNEVSWWo4b2FhdVU5M3lUSzJsbzlDUHNPN1h2aVFDczh6UDBQTVFvaU5kUUZCZW01aGo4V3FiSnZoMjdhZDhFNFViWTBteUJ5R1YzNHoybjg3TTZiOEl1T19GT2VyZVRlRWNr?oc=5",
+   "fields": [
+    "27"
+   ],
+   "en": {
+    "t": "SPH Media partners Apple to bring its journalism into Siri AI"
+   }
+  },
+  {
+   "id": "f8c302f14d16",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "The Scientist",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc28xdm5zOXo5dHRhSUFuVlVLNkI5WEVHMk1BZzlxaG1TS2lhMXVMcFJwYmdkc24xbXo0bkg0MExpUk5KcGJCNXZQNERoQWZLb1BBWkxKUW5GTENQckExNnF1RktaRnRsRVJEb2dNVmlpME92LW9veE1fVDdRYlB1ZHdMMnhBWWNSMDVGMk00Nlg?oc=5",
+   "fields": [
+    "19"
+   ],
+   "en": {
+    "t": "Competitions Give AI Drug Discovery a Reality Check"
+   }
+  },
+  {
+   "id": "afe6fcb48f86",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "Business Insider",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE5RUnJaR1J3SnA1d0Y5TktxWXplUldQdkhLaExUUWdrcTFqaDRTUDFfS25HU0RCYkpMWHZqRm9CdEVkTDVPYlhldE9oYkh6OWhXa3JyQkw3bThsVmdTempZOTlvbjE4dWlUUFZtbUJubHo1X0h5OHlHQmxvMGNWc1FsN2F2UFViLWdPUjU4SkVJQlljdklja3hBX05sUQ?oc=5",
+   "fields": [
+    "15"
+   ],
+   "en": {
+    "t": "SpaceX Rebrands Cursor As Grok Build in Its Push to Own AI Coding"
+   }
+  },
+  {
+   "id": "a0a55f4f20a5",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "Inavate Magazine",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSXl3dTk5TVVCclNJZVV2SGlvV2h4RXNLa25hMzNvWlA5ZHdCRkZ4VDVicTVXbnVEeHVwVEZ6MFJqN25Fb3N1bWs0VHlVR0RJVlQ0dXBqZXBVY0pCdmFNRktQWno5SGdXeTFObU9DdFlvVV9BOGFKNzhLSElKcEtRd0k3VDBWdjE3YXdDcHNpd3BXZHRLeDRkOEd3RVI1THBCRE1BOFdaYnNRWlJkZ09GdmxTWlctcEZfVWJzelhxRjFrMFdf?oc=5",
+   "fields": [
+    "27"
+   ],
+   "en": {
+    "t": "How do you deliver AI translation for 3,500 delegates? Here's how WBC did it"
+   }
+  },
+  {
+   "id": "8fb2bf754446",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEpadWh2Q0tqR3pTWk82QTF6cXlSUEVtc3oyLThkQUZDYzBISEs0TUl0U0ZqN2Z6M2xXR1pjcTh2ZUZOZUVZNVpNa2xVaXdiZVh0VFg5R24tOS1VUEVMLVp6am1SamxBWEpwWk5sQ1owcE1fd2lfWEVfOVd3aVdrX1dIdnJlUXVuZGVTOEtFclFpMHVteVBKUjVUTnk3cnQ5dHc?oc=5",
+   "fields": [
+    "19"
+   ],
+   "en": {
+    "t": "Exclusive: New AI-driven chemistry discovery points the way to ‘alien science’"
+   }
+  },
+  {
+   "id": "82bb77c42958",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "KQED",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZFFQTURGRVZjaTFXRVVpc3dKZjc3Q1FRMFE0UWJjcU43UElvSXRxeTFXekZMS3BMUDMwV1hpX1BVTXBidTdiaUFBeUNybURtdGc1NjQ2dDZqMnVKT1VVdHM4WEpHZnpxVFVHTE5yMXc4c0ZZNTFxRXZ0TTJzTzc1TGdMWWlYNTlCMmstblRaN2pCdw?oc=5",
+   "fields": [
+    "15"
+   ],
+   "en": {
+    "t": "Has AI Changed the Field of Mathematics Forever?"
+   }
+  },
+  {
+   "id": "7dcaee07381d",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWIwbkVnUnJURmpQUG5jalJPOEVEd3NSWEdVc3RZSEZJcnhiR21PUmFDTDF2SllvcmF1WU1McDRadTR6Nm9JVGl3anotUlotM3JiQVRnLW1GbktrMkVNYWtSWTczX0lYSUV5UmZQRkUzRG5ZN19XOVdLcW5iNTUwbm9OYW9HenVhZEFZMWdGUk9qbmItZDNhRDgycXp4ZUZwclJEUw?oc=5",
+   "fields": [
+    "53"
+   ],
+   "en": {
+    "t": "Dexory founders say physical AI lags far behind chatbots for lack of robot training data"
+   }
+  },
+  {
+   "id": "742c6db07b7e",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "Kotaku",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR1pNZ25uYldCMzh4b0pZc3drTDluV1I0d2ZHRUNjbmJhbkZpNVNJSUoxYTUzZVRuOVdxRW9mN3UzdnJHQXZwdS1nNGJtTjUyQnJUS1JycGtfUDhsRHVISWdFZXIycUZ1LS1xLTJDYTNpY0c3MkVHYVhEU05jVTJDMkJwdHB0TURFTGUwT0dpQXpVel9lSEpqMDNwTldTUjh4b1JSQ3RyektEV1Y5c1FRT2lmVElhLUxMLUpfUkY0R3BQWm1h?oc=5",
+   "fields": [
+    "37"
+   ],
+   "en": {
+    "t": "Your Weekend Chores Just Got Outsourced: Roborock's Self-Cleaning Robot Is 43% Off for Cyber Monday"
+   }
+  },
+  {
+   "id": "6bcb8b7f0353",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "STAT",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNakdqaVE0WXNzeTI2MDVmQ0J1THBEVDdsNTE1c2N1WW1EN0c1aGNDUTJrUU5YQm1ObzlCNjFjVWZ6SzRpcnBnTlJQRUFETDhaU043eHVZSlNGWlpTVTRnaE9OdXZYNG9GdUZHY25XcThkZjZHdFZCU2k0djc2MWVnUHAyS1RfS2diejg3MXpn?oc=5",
+   "fields": [
+    "29"
+   ],
+   "en": {
+    "t": "California is banning AI doctors. Instead, it should follow Utah’s lead"
+   }
+  },
+  {
+   "id": "5ae327914d6f",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "Time Magazine",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmt4SUxIQjlvdk85WE41SlNjZ1dUd0dLa3JzMHV2RE5tLTZpSkpOTUhZbzJnTVpJTzV1MEpqdWxEOVoycXRGQXRuUHQtQXhERDJMb1BlR0JNMFNXclZmZzRhOURuME5ualpybUdCVEdBUjh2Ni1zTWR6ZWk1MHJnZjBfcU8yVDAtMGpOUG1xdC1WM0x5cnc?oc=5",
+   "fields": [
+    "15"
+   ],
+   "en": {
+    "t": "We Don’t Know How AI Systems Work. Mathematics Can Help"
+   }
+  },
+  {
+   "id": "4fc062b01e51",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "PPC Land",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbFFabU0zWmF4MGk1RFBSR2tLc3BMSW8wbWowd2p1RkUzZnlhYlVmZXFmcVBGUjJ0bGU2Qkxnb09HZHgzX1hfQTJhMHlPT2tUcTdOVFdSTFhveWQ3bkxtMzVFLWZjYTRSTGFvZUdXTmRIN0V2SlZVLTExMURkMm1rMHRTLWZ0eTVtUEMwSTVxeXU?oc=5",
+   "fields": [
+    "43"
+   ],
+   "en": {
+    "t": "AWS says its customer service AI predicts needs with over 90% accuracy"
+   }
+  },
+  {
+   "id": "462a4ca26ee7",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "Common Edge",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGdqRURfcFBoalNjSEV2QnlmOEY4ZlhLQ01TUzNnbGRDajFKc0F1QkJmSHByaUZiLUpYZEhlaEhWZmRQZWFVekRRM1p1ZDg2d3JZbGxoTDBlc0pLX25QT3FGYmZtTWtOME5MelI2SVk0UEx5cF90TG8wS1JzSmw4UDRyM3VnRUFCREoyc0MwN3ZKM1VTZXRadTZtZ3dNTEE?oc=5",
+   "fields": [
+    "17"
+   ],
+   "en": {
+    "t": "AI Won’t Replace Architects: It Will Reveal What Architecture Was Always For"
+   }
+  },
+  {
+   "id": "3953d2656f5e",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE90RFVQZnlWbVFJaUZHbVBxOWp0cGNTYTcyVkxTUVptX0hxZHN4V3A0cDhnMDhPVEJOWHgw?oc=5",
+   "fields": [
+    "43"
+   ],
+   "en": {
+    "t": "Finance Teams Surge to 41% AI Agent Adoption as Data Entry & Human-in-the-Loop Controls Reshape Enterprise Automation + Video"
+   }
+  },
+  {
+   "id": "39350a91b2fe",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "CX Dive",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjdhSE5IZ1dBTjRhUksybno4cVNha1lZUnMzX252cHFSbGRYU09LcjIwdjUtSjlLNWlaXzVWQ2ZiWVhXWUQ2QmZQVjBNSk1BbVRQYmdhSEdkeWlDUElwQVdSc1NIak90THdBZWh3VS1IQkRzczNsWS0zRk1RZ1NJRXYtaEE1b09qeGdmYXBQc1hsREVqYTh0Sm1QWEhDLXM?oc=5",
+   "fields": [
+    "11"
+   ],
+   "en": {
+    "t": "5 executives on the benefits — and risks — of personal AI agents to their customers"
+   }
+  },
+  {
+   "id": "3705b6d5d065",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "Sacramento Bee",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nNFhXaW5xeDZJaHFDcEJBV3N3OTNLajZ5bkpYb2FfSHY5Yi1Sbk1yREFhLXVGQW5oVGFsT1JVaElUMUE5NkRJUjhsV29oNnJIRmlrRURHYmJING9rUGRXXzlQbTVVM3lka1A0VjFTbVdraFXSAXNBVV95cUxPYWVxMVJGeTJSSGllMk1uUTQwMjBPS21EVEVWMTJZMmFHblZLd0owR1lyNmJNOTNKUzI4TEN0WXdzenRIN3g4TWdpejNfR3ZhUHBsUUFOdFYyUHczWkdUSjUxTVhpNEpFc1FSSmVROWpSbkM0?oc=5",
+   "fields": [
+    "43"
+   ],
+   "en": {
+    "t": "Will AI replace human workers? What one company learned after handing customer service to a chatbot"
+   }
+  },
+  {
+   "id": "2baf7c4f0c12",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "Medical Xpress",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQktLVGhEWWNoR0lEeXhaLTZkVmx4eHFUVUt3bFZKSElqSlB0XzlNMFgyTERJbjVIbC1Gd0JSMXRMV01zVVlJemlYSjQzV0QtVjVpLWdtS0lvOWZVNXNGMEtPRzUtRDMtX1p2M0o1X0w2RVhaY2ZBeHc5M3NSaGNDdQ?oc=5",
+   "fields": [
+    "21"
+   ],
+   "en": {
+    "t": "AI chatbots may change how young adults seek mental health support"
+   }
+  },
+  {
+   "id": "26e3e237441a",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "The American Journal of Managed Care",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVRQcjFUYjVocUxXZDNHUXNWWjZrRXQzMXdUQUszY21Rck1WMmpDQnhTN295bmdGM3pHZFVlMFpUSU1IQmh0QlNuX1otM1FxOHh2VFl3eUxqa3JucUk4Z19ORWlhb1pnWGc1OWlERV9KMWRwQ2QwNDlxSXpsR2l4MWxaODA0cVQtZmQ4NUp6SEgtU1ZJOFFv?oc=5",
+   "fields": [
+    "21"
+   ],
+   "en": {
+    "t": "AI Chatbot Use for Mental Health Tied to Higher Depression, Anxiety"
+   }
+  },
+  {
+   "id": "06dad691e1cf",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "Fierce Healthcare",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0ZlQXFYZWxrZlFBVy12dkU3SjlBOWNwTzJXczQwdlRSNG1CSlJGbWQxMU9BWkxGQ2RORG92clk1aEJUTmxqV29qT2lTaW1rVlFfV2ZXYkc4TnlSdTAxTzVIR2laUV9tN2RxMFVZWm1VbFctaWdzUDRVWG5MOVRzdG5OWFVJODdqSkNCLUpBMVBuZlQxQ1FWM0xpUTdUaXAwdG1mZUF4eUVKQkNIS055RzFLc3I4aldW?oc=5",
+   "fields": [
+    "29"
+   ],
+   "en": {
+    "t": "Doctors shape hospital reputations. AI barely registers, a global survey finds."
+   }
+  },
   {
    "id": "e0058837711d",
    "k": "signal",
@@ -313,6 +573,19 @@
    }
   },
   {
+   "id": "f0fc9284eee2",
+   "k": "signal",
+   "date": "2026-11-27",
+   "src": "Global Investigative Journalism Network (GIJN)",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM29lNHMxZmQxcWstQ29DMUFjbXRtRnI0VTRmTTdVSmVyVHR0bGdDWXFyRE4yeUVjbFk1S1NnVXFFTUFnZ0ZuSURYdnQtYms5LS1HZUNsSUN5eERJaXpfNnZBSzJOZHl2b3BRRVFST0ptZURxLXB3WHA1R3FxVVRqMlZSNzk0bXNNdFIxTlRMM2NYRmx6Y0JUZg?oc=5",
+   "fields": [
+    "27"
+   ],
+   "en": {
+    "t": "The Rise of AI-Generated ‘News’ and Fake Journalists: What Does It Mean for the Present and Future of Accountability Reporting?"
+   }
+  },
+  {
    "id": "ea87c16f3797",
    "k": "signal",
    "date": "2026-11-27",
@@ -391,6 +664,19 @@
    }
   },
   {
+   "id": "a433729e5b58",
+   "k": "signal",
+   "date": "2026-11-27",
+   "src": "Barron's",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjVBQmdpU09pZXdvRmNYTnpTRThRVUxldWJRVDR0dDk5RjVJM0c1WWN1SzU2LXNzakp4aHB5TVlsRjlkdldhWjVlOVRoMW9zZmNXelFKS0IxLVo4OG9JZ0hBcS1SbV95QXpxR0d1Rnh1VWxfNmxOZU85VkhtUGdNMERTdFdhRHhlOFpn?oc=5",
+   "fields": [
+    "17"
+   ],
+   "en": {
+    "t": "Anthropic and OpenAI Race to Embed Engineers as Faith in AI Buildout Wobbles"
+   }
+  },
+  {
    "id": "9323a6802eb9",
    "k": "signal",
    "date": "2026-11-27",
@@ -430,19 +716,6 @@
    }
   },
   {
-   "id": "5ce16b210d23",
-   "k": "signal",
-   "date": "2026-11-27",
-   "src": "The Decoder",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEcyV0FUdmNHclVidGdNNGhyUFdUbVR0aWtadFJoc1hjOE1uaW9TM3VZenBvanFtVDhtbGRrMUJkREVMSmVVVU8wZzZvd19mU1p2S3JLb2tUb2k4XzNBOXYyVDA2ZjExQUxqTG5wRlZlQkRxWFdBdE5GTzZ0MVczUE1uaW1OVEUxZy1WVjZjZXE4UldqeXBVcDdTeVJJeTJFV0o3Vw?oc=5",
-   "fields": [
-    "15"
-   ],
-   "en": {
-    "t": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?"
-   }
-  },
-  {
    "id": "543f976977a4",
    "k": "signal",
    "date": "2026-11-27",
@@ -466,19 +739,6 @@
    ],
    "en": {
     "t": "PartnerRe and New York Life expand AI use in insurance underwriting"
-   }
-  },
-  {
-   "id": "0cfe9b27c402",
-   "k": "signal",
-   "date": "2026-11-27",
-   "src": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBrbW9qNWZldkVpVjk3N2VXQ1d2WFNwWk1OdXJEd0VyamFSZTFPMGJTOGxoTXFaVGNYMWJN?oc=5",
-   "fields": [
-    "15"
-   ],
-   "en": {
-    "t": "AI Coding Agents at Scale: Enforcing Architectural Guardrails, Runtime Verification, and Formal Checks in 2026 + Video"
    }
   },
   {
@@ -560,19 +820,6 @@
    }
   },
   {
-   "id": "a25edc82ae63",
-   "k": "signal",
-   "date": "2026-11-26",
-   "src": "CTech",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94ZkNoZk1OeW4wby05bUFrQ29iWXB2dl92RkxvMU5UQ0pDXzN0SzkyWVA2enNtVEdIV2JzZWdSWHBXSzJlZ0lYN1pCMGdWQkVpdkZLaGx4cWVyUUpUZURNd3k4X1JVN2c?oc=5",
-   "fields": [
-    "15"
-   ],
-   "en": {
-    "t": "AI is increasingly replacing software developers, while lawyers are using it to work smarter"
-   }
-  },
-  {
    "id": "8850a358c335",
    "k": "signal",
    "date": "2026-11-26",
@@ -635,19 +882,6 @@
    ],
    "en": {
     "t": "AI Customer Service: Who Carries The Burden Of Being Understood?"
-   }
-  },
-  {
-   "id": "06c3db148c2a",
-   "k": "signal",
-   "date": "2026-11-26",
-   "src": "Mexico Business News",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzNMX3lvbDFIaXdaUWNxcTZJWXdJMndOaEFxZDhNT0FadUxkeWxCcldMcThzVU5xYUZCdEVxS3pJaEd4QlNWdmVVV2oyQXFESWtlM25oRDhnWGpPTEtiQmFibHZPdnhkS01wMWREQTRIaGZLNGNtaFk5VWZVWEhkN0FXYmRIU213cjU4Y21QN0RBRmZj?oc=5",
-   "fields": [
-    "15"
-   ],
-   "en": {
-    "t": "How Companies Measure Real AI Coding Tool Adoption"
    }
   },
   {
@@ -843,6 +1077,19 @@
    ],
    "en": {
     "t": "The Security Dealer's Next AI Project Starts in the Back Office"
+   }
+  },
+  {
+   "id": "1baeec94a9ac",
+   "k": "signal",
+   "date": "2026-11-25",
+   "src": "GovTech",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWd0aWlrTWhFdlM4dEV4X2tIbElMTWoyQnpBbTNmc0JzWHNzcUJLYUdYZUZYalppTTliZldaWG52NlVNbWh0NFphRUJmNkpLMGdSLTBjRGM4U2lSQUgxMjJ4NUE2dms0XzZ4aHZCd0w1ZVRrRTNELXYyTWpfSHVlTWxFRWtUYmhOZlUyR040S01tUFk3RFZ1T0VweUlZMEVuSnNjZlp3?oc=5",
+   "fields": [
+    "25"
+   ],
+   "en": {
+    "t": "Proportion of Teachers Using AI-Powered Tools Plateaus Around 62%"
    }
   },
   {
@@ -1106,6 +1353,19 @@
    }
   },
   {
+   "id": "acfb378e0bd9",
+   "k": "signal",
+   "date": "2026-11-23",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFpmUkVHc2JjTWYtenpNaDMtVUhVNHBRS1ExTFhJRnFMNU9vWHYwSFlvZmoxcmZXUXhieGl0UGRqdzdJXy1pUGY1Ul90QW93OTBET21hWkRDd1pOWUlhTWQtcGdwZE9fOTAtTmVjYU11VWZTOGpMQXhiUlg4bzh6bEtVOHhBWEFFZGJxLVdveUd3MEdMOU1RU2JjTktnSU1UYTNTVzlCTkJBdUVGUF8tblk0RQ?oc=5",
+   "fields": [
+    "23"
+   ],
+   "en": {
+    "t": "New AI rule marks a first for US federal appeals courts"
+   }
+  },
+  {
    "id": "ab3d7a486e32",
    "k": "signal",
    "date": "2026-11-23",
@@ -1314,6 +1574,19 @@
    }
   },
   {
+   "id": "ef90db75da74",
+   "k": "signal",
+   "date": "2026-11-21",
+   "src": "TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTVM0WGVYd0FwWkM5Y3ZuNmo0NHJpRVBBc2tzSXBfNVUwbG9vankwUnFaTFJ0Z2RNUEd1bzdGTTVrMkczR1VCQ2xjY3oyMk9iaW9QNV8xcjFDdkVpVEFjbl9GbjE4TEV0STJESFN5clo3VXhaWlpfb2pRMDNKdEc4dzlqWG5YaHNyUUs2NWZTRnJON254WDRVTDR2SDJYUXQxV3oybUh1REZydWFiRUxFLTV1UHByUnMxQnFVNmt1UkFnUQ?oc=5",
+   "fields": [
+    "33"
+   ],
+   "en": {
+    "t": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance"
+   }
+  },
+  {
    "id": "a7d2869fca7b",
    "k": "signal",
    "date": "2026-11-21",
@@ -1457,6 +1730,19 @@
    }
   },
   {
+   "id": "d3301a63c897",
+   "k": "signal",
+   "date": "2026-11-19",
+   "src": "Data Center Frontier",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQnZJRU55TXZTSTVsdTlVNkpCNGlCbmMxOFhoX19FZTlYN3E2OFB0RllsTHNmSlk3VVU2QmpGbUJGZkVuWUloM1dsWnlud29WVHNiRUVyLVFhNWJsZUNfb3hmd1BsdDZiZkNzRWNPc0RFeDk0UnQ2dVZ2SF9zc1VfNXhHMElRT0hrUGFCQjE3Zk84Uk1KcmgzTUpfclFMX2tzeWV2WDFtZnlqUDlzRUh2c1RxNHFrZ0F4NFJOd2RMSHN5LWcxamdNZzkxOTE3bFhtMjhoQ0ZuZFljcnRGSzZDX3Q5M0xHUQ?oc=5",
+   "fields": [
+    "51"
+   ],
+   "en": {
+    "t": "Oak Ridge's AI Factory Moment: Lux, Nuclear Power, and the Next Data Center Frontier"
+   }
+  },
+  {
    "id": "d2a2ebaade85",
    "k": "signal",
    "date": "2026-11-19",
@@ -1509,16 +1795,16 @@
    }
   },
   {
-   "id": "b678706ccdea",
+   "id": "b78ac1b77cd0",
    "k": "signal",
    "date": "2026-11-19",
-   "src": "Hogan Lovells Cadwalader",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWNKejlHS2EyVWpfVlVQWk9VQ2NSSzVUdHBERTlOYmlDRkxJMnR2eFQxWmEyalJ1aWtHMzN4a1U3bDI0WDJjN093ZFdPMkxETkhrakhoWGYweGFEZEExOXl5YmpVaHM4aS1qVmk4Vjg1ckstU1d6LUdwQkgwMEp2endGdkNrYU5jNjVqRnZpOV9YNjZUMmZYemNLaWdnajIxdjF3?oc=5",
+   "src": "Stanford HAI",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLWZod010eVZUamRiOEdzbTNSUFVCVkVtNjNRQ1hMMndnb3BEbEotRHlpZjkwVGlXdjBwVVYteC12OTlmVlJYWHc5TXRfbWhvOFdETXBrN0h5WlQ3U29iVG9oOUV1d3AwcFlWaHh0eTh4amtLNkQyd2c0R2tjeExjZEc0OUNfWGhRdUpNcHc1WlVHaFp0bU9aWVIwS2Z0V09XNHBzdQ?oc=5",
    "fields": [
-    "43"
+    "23"
    ],
    "en": {
-    "t": "California imposes new human requirements for AI customer service"
+    "t": "AI Might Be Flooding State Court Houses, but Proving It Is Another Matter"
    }
   },
   {
@@ -1571,19 +1857,6 @@
    ],
    "en": {
     "t": "Older Caregivers See a Role for AI, With Limits"
-   }
-  },
-  {
-   "id": "921eb5c2977e",
-   "k": "signal",
-   "date": "2026-11-19",
-   "src": "Forrester",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWGZiZ2Q0c1gwdU1sX2pNU2UzNHMxMFJMY1dHV1BFWlBTWTJzZzdLTGZ1MTlHd2k4Y0xJMjMyVVBaUWRWQUNwWjFTbkliS0NBMzlHUk52amMwRFczVW1KcWNBOFd6NExlbWlESTVWLWlDV2sxQjNSYUhZb0NtSlh4ZHZRYThqcWZrNDE4WGpJQVFvdDVWNUE?oc=5",
-   "fields": [
-    "43"
-   ],
-   "en": {
-    "t": "The Conversational AI Land Grab Is On For Customer Service"
    }
   },
   {
@@ -1925,6 +2198,19 @@
    }
   },
   {
+   "id": "cdab2a8a6916",
+   "k": "signal",
+   "date": "2026-11-17",
+   "src": "San Luis Obispo Tribune",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTG1pcFJCN3hPdjBSaGE0NHFPajZ1OVowRUlaTF9TUkVidDJndjFCemF1X01vYmNDM3Jadm1pWVBlYWhoUXNQR0U0T28td1RmMHJsQkxWNElSOGdkQU5jZVJSTm1laEUxWGZqaVJLc0t1WTNVX2FUQU5YUjlrVnJLd1dYUUlpNEptZHpTaDJwWmJNdF9hWlVV?oc=5",
+   "fields": [
+    "51"
+   ],
+   "en": {
+    "t": "Look inside Cal Poly's $3 million AI Factory (Video)"
+   }
+  },
+  {
    "id": "bbca68fb9fef",
    "k": "signal",
    "date": "2026-11-17",
@@ -2040,6 +2326,32 @@
    ],
    "en": {
     "t": "Challenge remains for AI elder care to reach those who need it"
+   }
+  },
+  {
+   "id": "3767a945474b",
+   "k": "signal",
+   "date": "2026-11-17",
+   "src": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53MTVxN0s0LVZPaWNYcXNJVWN6SVFnN2JyYllRTUw5RmV0S3NISnRtQzc2bXp6V0VTQVp1bTV5cGhoSVZlYndvMjMybUgyNVo5WVVqMHhpR0ZheWs1OTQzeUplUjNnU1VraG4yQVVNX0dDMF9jMVE?oc=5",
+   "fields": [
+    "49"
+   ],
+   "en": {
+    "t": "Samsung Electro-Mechanics AI Component Prepayments Top 1 Trillion Won; MLCC and Substrate Prices Rise Across the Board"
+   }
+  },
+  {
+   "id": "19191e7fb6f0",
+   "k": "signal",
+   "date": "2026-11-17",
+   "src": "Global Venturing",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS1RfeVV6dF9CcTUxcWlQMlFJU2dpeHFkRHBMSUo4Tk5YR2VSeXZVM2ZYWURvT01IdVMzODdIX3lPem95UTFDQjFRUmdUUURRMjd3Q0NTcnpOUVdIY0JwWFUxQThwM3JVUmJfT0ZlWG1vRHJJcWVkSHh1ZjA0aTJmX0pTM2ZWUEdVNkx1dHZDdXdxUE1YLXEweS1Pcjhac1VTRWIxS3ZQTkJMZTVBNUFIdGJHY0d3U21jR0dJ?oc=5",
+   "fields": [
+    "47"
+   ],
+   "en": {
+    "t": "Taisei launches $150m CVC fund to invest in AI and robotics for construction"
    }
   },
   {
@@ -2369,16 +2681,16 @@
    }
   },
   {
-   "id": "4fc398fd874c",
+   "id": "54ecd9651636",
    "k": "signal",
-   "date": "2026-11-12",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQckRIRmJ1aXVQMURVeVdxSFlXcVhvaEZtNFVucktJUU1OQmZDNlhaT3JvZ0xuT0lMNEs4T2ZnRE5HNGhIZEhmV19nYnFpQ0s3UzNrVi1QSDFMMUUySGFGOFZCVGhmQ0w3WVRDUE43NGVKZUR6S21uaWRSd1NJSk9zdWE3REU2TnVDNEhNVzNWc0kzT24wU25VX21zdmNKWVU?oc=5",
+   "date": "2026-11-11",
+   "src": "Science | AAAS",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNUtoR1czN1l4R2x3NFZVUFBHazlfTDVYVGxNcldvb2h4Qk9CNDRRcFN1UTg1VTYtS2J3X3N2SXktSjRwVDlQSG5scVMzaHV5ZWNJOHl0LWVTaWJUWW1LYk8wQkFKa1BnLXAwYkxldlRfRVM3OV93eW5ESG1LWWFkZS13QWh6WkVPWVd4dFdFNzBPb29yTkxLWHk0VE14UzJWQXc?oc=5",
    "fields": [
-    "47"
+    "19"
    ],
    "en": {
-    "t": "What Trimble (TRMB)'s AI Construction Tools Mean For Shareholders"
+    "t": "AI rivals tackle one of physics’ deepest mathematical challenges"
    }
   },
   {
@@ -2511,6 +2823,19 @@
    "en": {
     "t": "AI voice assistants are taking over nurses' patient-education and follow-up calls",
     "p": "Hippocratic AI's Nurse Co-Pilot, built with Cleveland Clinic and other systems, covers admission education, patient education, caregiver engagement and medication adherence; WellSpan's AI voice agent handles over 160,000 patient calls a month."
+   }
+  },
+  {
+   "id": "3a3f21c4221c",
+   "k": "signal",
+   "date": "2026-06-08",
+   "src": "Thomson Reuters tax",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHpfU0RZWVh3anBRV0dNSi0zSU54U0UtaWcxV0NmVnprdHlnNVNfOTRWVFpvd21EelV2T2tWYll0emtEUTN1UGxHVnJpVHdLYTJhdHJfNl9tNjlHdWZGZ2lKb0NIaEZvaENUemFhMEVtS1VXZEVrVUtpa1M1Q3ZoVHlNUWFBazlKNDA3SUQ3LUdIcllT?oc=5",
+   "fields": [
+    "13"
+   ],
+   "en": {
+    "t": "Impact of AI on tax and accounting professionals"
    }
   },
   {

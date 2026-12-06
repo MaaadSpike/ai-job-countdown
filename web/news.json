@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:54Z",
+ "updated": "2026-12-06T21:54Z",
  "fields": {
   "11": {
    "zh": "管理",
@@ -92,6 +92,19 @@
  },
  "items": [
   {
+   "id": "7cda2421dd53",
+   "k": "signal",
+   "date": "2026-12-06",
+   "src": "DataDrivenInvestor",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVFhzR3o2ODB1OFRuRjZzQnZkeEJraU04VGtzVExTeTZwdDV0eFZkbmVpdndTcEY5dm9nRkRtQnNFS3NoOUI5VW1neWZ2Z09ZdDdyRzVVUTZxR0xuMHdZV29CZFdSeVRSWnNuNW53Z0xSaWdTX19mYzk5TURCLWoxU0JkR19lTG9JLVc5QzNDclNFUC1scGtyWDFuSDZsSW84c2NyM3FPUHRVSVVZLWlhUmtDb3R4TzNqcnNIcw?oc=5",
+   "fields": [
+    "15"
+   ],
+   "en": {
+    "t": "When the Combination of AI and Mathematics Changes the Security World | by Mobin Shaterian | Dec, 2026"
+   }
+  },
+  {
    "id": "d5ea311487af",
    "k": "signal",
    "date": "2026-12-05",
@@ -167,6 +180,19 @@
    ],
    "en": {
     "t": "New AI app could help doctors identify airway problems sooner"
+   }
+  },
+  {
+   "id": "e3f37c8abd49",
+   "k": "signal",
+   "date": "2026-12-04",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU1J4SW5jZm5RMW5WcjVPVFcwN0RveXBxWjVDX3ZfV042eFhJeFphZUhfM1l2cEYwM3h1NEk5NzFDVEMwRzU2ejE0R0tWd3lCMzkxR1pqR2xIUDZZbmhqMHZxSDZ2SldjRGxWVVhNQlB6dTQwVVlwS1JmTTgwZWpCTUhxdC1OOV9GYVgwU0FDZ0ktT0ZxcGoyNGJuZVc?oc=5",
+   "fields": [
+    "41"
+   ],
+   "en": {
+    "t": "Is Adobe (ADBE) Becoming A Bigger Force In AI Retail Analytics?"
    }
   },
   {
@@ -378,6 +404,19 @@
    }
   },
   {
+   "id": "1ad6d6c0b352",
+   "k": "signal",
+   "date": "2026-12-04",
+   "src": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTJDQjdmM3lZejBjYlZ5dWpXV0V5SHlJQllhSDlCMDkxMi1KNXVYR3VMdDlhUEtBNU1wZmI3dWIzMUEyZlJhNzdldkk1MGMyV25Cd2N2eWZxVkVTRmUybEk1cU0zZTUtYkJ6cFUzTUg3UkpvZ1VGYnpJOW5JcFctcUloRElxWlNHM2MyTzZJdHBkYW5CWGp1dXpjeUt5cFNxcW1WQlZyTmM2cVBkeGc3ZzRR0gG3AUFVX3lxTFBDR044YWFNdFY5c2ExVEY5MWJzUXluZzdzWENlOUN6XzdTTjFCdGVuR25iejdmQ1FTWVhocTlGeWlMSEdWcG1GSG9CekpMUEIzVXYyRS1ldEJEclRjMFVRdGxBazdIdHpxYWpiNGpLQW83aGxsVEc5NllaUHFaWkZnaDhVOV9IN055eWZtTHpMcTBtdVFhZS0yVDFiU21pR3p3aDJPZjBRdUhsenpnSlNXSlVrbTRzVQ?oc=5",
+   "fields": [
+    "33"
+   ],
+   "en": {
+    "t": "AI enables mass surveillance and profiling of the public, study warns"
+   }
+  },
+  {
    "id": "18eb767a269b",
    "k": "signal",
    "date": "2026-12-04",
@@ -453,6 +492,19 @@
    ],
    "en": {
     "t": "Yonsei, Korean Design Society Explore AI-Era Design From Child Care to Humanism"
+   }
+  },
+  {
+   "id": "c80ec0429853",
+   "k": "signal",
+   "date": "2026-12-03",
+   "src": "Gasgoo",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZzh3enpxYXJhYUJhRDhvVi1YbmJDdVVaNFdyZ2I4Z3ExOWNGNDZpbzlXc1F5dEIzbHNaTHpoM0EyZE52V1F2alpGRnh6RnRfaGF5dUQ3R1hBUFVrX1g5SGdTR19oSTl3U1YyOVpzNXdLdFJ5UjZOX1dKTTh2SUZ0aXFrbHkxbW0zZWlWa1o1S05ZSHZwVVFMX0VfcW9xNTdtRVFpdFRjc2xUc1JfTXVxSWJibkVsazJfSUtFSkpzRTM2dw?oc=5",
+   "fields": [
+    "53"
+   ],
+   "en": {
+    "t": "Pony.ai partners with Bolt to launch Robotaxi services in Spain"
    }
   },
   {
@@ -1392,6 +1444,19 @@
    }
   },
   {
+   "id": "eed643521d3d",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNR04yVWdUMzNiQnBweDUtX19ha0NNTDc5QjhHajc1NE9wQ1h2T0RoT0JDR1JLMmloMTVyVEt3amwtT05jMnd2aGdDN3pESVBCbWthS1U3RWlYS1Z1Q2lFQTNYM2N4YmVXUktfRg?oc=5",
+   "fields": [
+    "51"
+   ],
+   "en": {
+    "t": "New Nvidia 'AI factory' announced in Israel with 200,000 AI GPUs"
+   }
+  },
+  {
    "id": "ce1826a44133",
    "k": "signal",
    "date": "2026-11-30",
@@ -1405,6 +1470,19 @@
    }
   },
   {
+   "id": "b434f6cdb756",
+   "k": "signal",
+   "date": "2026-11-30",
+   "src": "Applied Radiology",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcEVJRE5YdVhfd2FXRnZGYzF3WE83RDNseXc2aHZ5ZlNnOGJfbmdVa1hmUlRVLWVmVWxQdGRxd1hFQ0pqNkNZS0dNNkIzb3FVUmpISVY3czhZWjQtb2d3WndKRVd3RWlDVE9yOTBSNlFNaXVaN1U5OW1XcXl4TzQ1TnVMclpuMklWMFFjLWRkOTQycEJrVU9pdWFwV2lUVE8wSzZWOVFkNnFXMmtZV1ZWeEdB?oc=5",
+   "fields": [
+    "29"
+   ],
+   "en": {
+    "t": "ACR launches first accreditation program for radiology facilities using AI"
+   }
+  },
+  {
    "id": "b094639ca1d1",
    "k": "signal",
    "date": "2026-11-30",
@@ -1415,19 +1493,6 @@
    ],
    "en": {
     "t": "AI’s hidden attack surface: The silicon nobody is auditing"
-   }
-  },
-  {
-   "id": "afe6fcb48f86",
-   "k": "signal",
-   "date": "2026-11-30",
-   "src": "Business Insider",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE5RUnJaR1J3SnA1d0Y5TktxWXplUldQdkhLaExUUWdrcTFqaDRTUDFfS25HU0RCYkpMWHZqRm9CdEVkTDVPYlhldE9oYkh6OWhXa3JyQkw3bThsVmdTempZOTlvbjE4dWlUUFZtbUJubHo1X0h5OHlHQmxvMGNWc1FsN2F2UFViLWdPUjU4SkVJQlljdklja3hBX05sUQ?oc=5",
-   "fields": [
-    "15"
-   ],
-   "en": {
-    "t": "SpaceX Rebrands Cursor As Grok Build in Its Push to Own AI Coding"
    }
   },
   {
@@ -2653,19 +2718,6 @@
    }
   },
   {
-   "id": "070e736da6fb",
-   "k": "signal",
-   "date": "2026-11-23",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeE5Fcno2b3NKdkNQMXhxUzd0VTl2VXRQUXE3SktPTHRLTXBIWUl5N1hmYUtfWm1pSEpyb3FQY2RhZDVyaEJxY3RKazdTWmxCZ3ZOME92SHNrb3A0T0pjRk5HSUVaXzhiSFk1aEQ3aTZFdkJ1WnpPOVZaUE9CRlotZGhtNlpLMkNNQ1RUWHlRZVdWUzNtaTJtY25pdEt3dktGYUJPellOcjdKblFP?oc=5",
-   "fields": [
-    "41"
-   ],
-   "en": {
-    "t": "Alpha Modus Announces Settlement with Stratacache, Advancing AI and Retail Technology Intellectual Property Monetization Strategy"
-   }
-  },
-  {
    "id": "b3c18e314c6d",
    "k": "signal",
    "date": "2026-11-22",
@@ -2845,19 +2897,6 @@
    ],
    "en": {
     "t": "AI can potentially support family caregivers"
-   }
-  },
-  {
-   "id": "25a8c2bd135b",
-   "k": "signal",
-   "date": "2026-11-20",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVHNJNkVQU3lSYThweExDYkNqWXd5Y0xENWk5cFhCc3J3VVZiMktrdHVBZFZLWndCWTE5Z3lTQ256QlJrcUY0YlJOcW1fTE0tN0s3UzRWSzBoUzhqY2QxeTdPdzF6dUZpSGd5V1dPaVR0bl9ZS043ZlFTN1owUXNCS0lsdHl5bXJlZGdfcFhlZWMxRVpaUnpPMXR6SDk?oc=5",
-   "fields": [
-    "53"
-   ],
-   "en": {
-    "t": "Siemens (XTRA:SIE) Is Emerging As A Leader In AI Logistics Automation"
    }
   },
   {
@@ -3069,19 +3108,6 @@
    }
   },
   {
-   "id": "60305a3926d8",
-   "k": "signal",
-   "date": "2026-11-18",
-   "src": "Deutsche Telekom",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVlhucjRNbWt4by1ZTjhCckkwZHBIU1VVUGdkVEJqc29xNjlBU3dPX3Zra3R6dzA1VGxnVnhhOVV4MmlDc0xMekVjLUNybF9LTUVDaVhXRlhKWmN3VC1YQ2VyaUtkcnlFckYzdEJHM2hKcmZlZnhfTE8xRVNhSDdnbG5IemxMa05IdEJJaVl1OGhPRkViN29NVDlDNms5VllhWDBrMnNVVFVnenV2VGJN?oc=5",
-   "fields": [
-    "51"
-   ],
-   "en": {
-    "t": "microagi trains robots for European industry at Telekom’s AI factory"
-   }
-  },
-  {
    "id": "4eaeed562187",
    "k": "check",
    "date": "2026-11-18",
@@ -3118,19 +3144,6 @@
    ],
    "en": {
     "t": "Opinion | Restaurants need to leave AI out of their advertising"
-   }
-  },
-  {
-   "id": "f91c497d5ef2",
-   "k": "signal",
-   "date": "2026-11-17",
-   "src": "Innovation News Network",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNExLVWpUa0Y4NFFBUkhBTUxIdjFCcmNMTEp5Q3o5X2xQbzZLaDMzYWFRNExnRzB3ckdIZzl5cnNtcVY0SUFiNjl6ajVhRm1kOGJsQi01RG9IbGNIdEdfaF85T3EtZ0J3ZmlfUk5QejNNb3VvRWwtdjJZRVZRRTRNREZZLXBOMGV0d1lVVFJGRTZvRExveGp4Xw?oc=5",
-   "fields": [
-    "29"
-   ],
-   "en": {
-    "t": "AI surgery is finding value beyond the autonomous robot"
    }
   },
   {
@@ -3222,19 +3235,6 @@
    ],
    "en": {
     "t": "Taisei launches $150m CVC fund to invest in AI and robotics for construction"
-   }
-  },
-  {
-   "id": "b12064d5e33c",
-   "k": "signal",
-   "date": "2026-11-16",
-   "src": "Florida International University",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42TnZSQVFwLWQwZFFzTERlZE1Pa3NWYlBQQ0tGZUZrb3RRYnpXMlpPRFljSUllUjRnMnRjaDFoeWhzQ3dSRWpqSkRFTWR4Q2tMZ3BwMHFiTk5HQWpNT0kzR2otaWNGZlFSckNLb1k0Y3k0LWNVOWt0enRPajBiUGs?oc=5",
-   "fields": [
-    "33"
-   ],
-   "en": {
-    "t": "Under surveillance: AI takes aim at mosquito eggs"
    }
   },
   {
